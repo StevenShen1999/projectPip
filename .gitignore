@@ -1,0 +1,33 @@
+# Gradle / Kotlin
+.gradle/
+build/
+**/build/
+.kotlin/
+*.log
+
+# Local config (machine-specific)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Kotlin/Native & KMP
+*.klib
+.konan/
+
+# Xcode / iOS
+iosApp/build/
+DerivedData/
+*.xcuserstate
+**/xcuserdata/
+*.xcworkspace/xcshareddata/swiftpm/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env*
+*.keystore
